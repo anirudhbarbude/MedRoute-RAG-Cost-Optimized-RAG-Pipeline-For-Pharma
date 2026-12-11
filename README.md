@@ -15,3 +15,7 @@ A production-ready FastAPI + Streamlit RAG microservice tailored for regulated l
     pytest -v
     python benchmark.py
     streamlit run streamlit_app.py
+
+
+
+<img width="1038" height="620" alt="Screenshot 2026-12-11 213617" src="https://github.com/user-attachments/assets/26d25fa1-ec5b-47c5-a44b-898d7a2b5634" />
